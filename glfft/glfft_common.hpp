@@ -21,6 +21,8 @@
 #ifndef GLFFT_COMMON_HPP__
 #define GLFFT_COMMON_HPP__
 
+#include <cstdint>
+#include <stdexcept>
 #include "glfft_interface.hpp"
 #include <functional>
 #include <cstddef>

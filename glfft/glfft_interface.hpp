@@ -19,6 +19,7 @@
 #ifndef GLFFT_INTERFACE_HPP__
 #define GLFFT_INTERFACE_HPP__
 
+#include <cstdint>
 #include <memory>
 
 namespace GLFFT

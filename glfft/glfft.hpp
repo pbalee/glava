@@ -19,6 +19,7 @@
 #ifndef GLFFT_HPP__
 #define GLFFT_HPP__
 
+#include <cstdint>
 #include "glfft_interface.hpp"
 #include "glfft_common.hpp"
 #include "glfft_wisdom.hpp"

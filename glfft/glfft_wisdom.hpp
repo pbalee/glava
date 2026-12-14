@@ -19,6 +19,7 @@
 #ifndef GLFFT_WISDOM_HPP__
 #define GLFFT_WISDOM_HPP__
 
+#include <cstdint>
 #include <unordered_map>
 #include <utility>
 #include <string>

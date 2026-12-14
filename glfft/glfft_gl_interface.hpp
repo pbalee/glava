@@ -19,6 +19,9 @@
 #ifndef GLFFT_GL_INTERFACE_HPP__
 #define GLFFT_GL_INTERFACE_HPP__
 
+#include <cstdio>
+#include <cstdint>
+#include <stdexcept>
 #include "glfft_interface.hpp"
 
 #include "glfft_gl_api_headers.hpp"
