@@ -1,4 +1,8 @@
 
+> **Megjegyzés:** ez a [jarcode-foss/glava](https://github.com/jarcode-foss/glava) v1.6.3 módosított másolata, a saját Arch telepítőm ([pbalee/arch](https://github.com/pbalee/arch)) ebből építi a GLava csomagot rögzített commit alapján.
+> Módosítások (2026): a `glad` beolvasztva a repóba, javítások újabb GCC-hez (`glfft` include-ok, `-fno-common`).
+> Az eredeti szerzők: Levi Webb és a GLava közreműködői. Licenc: GPL-3.0 (lásd [LICENSE](LICENSE)), a beépített részek eredeti licence a [LICENSE_ORIGINAL](LICENSE_ORIGINAL) fájlban.
+
 <img align="left" width="200" height="200" src="https://thumbs.gfycat.com/DefiantInformalIndianspinyloach-size_restricted.gif" />
 
 **GLava** is a general-purpose, highly configurable OpenGL audio spectrum visualizer for X11. Displayed to the left is the `radial` shader module, or for a more extensive demonstration [see this demo](https://streamable.com/dgpj8). Development is active, and reporting issues is encouranged.
